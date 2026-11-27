@@ -13,10 +13,13 @@ Python
 SQLlite
 LaTeX
 
-
+Linux:
 This project utilizes a Makefile to streamline data maintence and running the project. All dashboards can be run utilizing *make* commands. 
 
 *make help* lists all available make commands.
+
+Windows:
+python -m RefereeAnalysis.dashboard
 
 # Referee Analysis
 
