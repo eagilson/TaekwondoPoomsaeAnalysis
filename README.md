@@ -18,6 +18,8 @@ This project utilizes a Makefile to streamline data maintence and running the pr
 
 *make help* lists all available make commands.
 
+**Windows:** Use `make.bat` instead of `make`. Example: `make.bat help`, `make.bat poomsaepro-build`, `make.bat dashboard`.
+
 # Referee Analysis
 
 There are 3 dashboards to analyze referee performance.
@@ -46,11 +48,11 @@ Each Poomsae Scoring System utilized different database structures.  A separate 
 The default import functionality assumes a PoomsaePro database. The PP_ScoresV2c.accdb and PP_ScoresV3c.accdb databases are currently supported. Support for earlier versions will be added as time permits.
 
 Steps to build the PoomsaePro data for analysis:
-1. Run *make poomsaepro-build* to create the databases and any missing referee assignment excel files
+1. Run *make poomsaepro-build* (or `make.bat poomsaepro-build` on Windows) to create the databases and any missing referee assignment excel files
 2. Populate the referee assignment excel files
-3. Run *make referee-import* to import the referee assignments
+3. Run *make referee-import* (or `make.bat referee-import` on Windows) to import the referee assignments
 
-If all referee assignment excel files are already populated, run *make poomsaepro-build-all* to build the database and import he referee assignments in one command.
+If all referee assignment excel files are already populated, run *make poomsaepro-build-all* (or `make.bat poomsaepro-build-all`) to build the database and import the referee assignments in one command.
 
 # Competition Documentation
 
