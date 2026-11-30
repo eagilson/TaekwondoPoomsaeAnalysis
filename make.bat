@@ -29,15 +29,15 @@ echo   dashboard            Runs Referee Analysis Dashboard
 echo   single-elmin         Runs Single Elimination Consistency
 echo   chung-adv            Runs Chung Sequential Advantage
 echo   build-forms          Build all LaTeX forms (TBD)
+echo.
+echo Note: Uses the currently active Python environment (no forced .venv activation).
 goto :eof
 
 :upgrade-all-safe
-call .venv\Scripts\activate.bat
 pip-upgrade-all
 goto :eof
 
 :poomsaepro-build
-call .venv\Scripts\activate.bat
 python PoomsaeProConnector\PoomsaeProConnection.py
 echo Running all .py files in PoomsaeProConnector\DataCorrection\ ...
 for %%f in (PoomsaeProConnector\DataCorrection\*.py) do (
@@ -65,7 +65,6 @@ python PoomsaeProConnector\PoomsaeProRefereeCreation.py
 goto :eof
 
 :referee-import
-call .venv\Scripts\activate.bat
 python PoomsaeProConnector\PoomsaeProRefereeImport.py
 goto :eof
 
@@ -75,17 +74,14 @@ call :referee-import
 goto :eof
 
 :dashboard
-call .venv\Scripts\activate.bat
 python -m RefereeAnalysis.dashboard
 goto :eof
 
 :single-elmin
-call .venv\Scripts\activate.bat
 python SingleEliminationConsistency.py
 goto :eof
 
 :chung-adv
-call .venv\Scripts\activate.bat
 python -m ChungSequentialAdvantage.dashboard
 goto :eof
 
